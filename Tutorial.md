@@ -16,7 +16,7 @@
     
     - Toggle between light and dark theme
 
-**. Sync-> Backup Current Notebook: Ctrl+B**
+**5. Sync-> Backup Current Notebook: Ctrl+B**
     
     - Backup the currenly selected notebook and all the notes within the notebook to the server
     
@@ -55,4 +55,3 @@
 **13. Sort-> Toggle Note Sorting (A-Z): Ctrl+2**
     
     - Toggle alphabetical or reverse alphabetical sorting for note
-    

@@ -1,6 +1,6 @@
 This is our third and final sprint, which ran from March 14 - March 25, 2022.
 
-We created some artifacts as this was our final app:
+We created some artifacts as this was our final sprint and submission:
 
 **Installer for Linux:**
 
@@ -14,45 +14,17 @@ We created some artifacts as this was our final app:
 
 [PaninotesServer-0.0.1-SNAPSHOT.jar](https://git.uwaterloo.ca/k348li/398-team-project/-/raw/master/ReleaseJars/PaninotesServer-0.0.1-SNAPSHOT.jar)
 
-## Summary:
-
-- Created StageUtils for save on close confirmation
-
-- Resolve "File Exporting"
-
-- Added OS check for snap enable
-
-- Resolve "Window should be resizable, and we can restore the previous size and position"
-
-- Resolve "Timestamp on last backed up"
-
-- In progress Code block highlighting and Custom HTML Editor
-
-- Resolve "Signal backed up notes and notebooks on ui"
-
-- Theme restores from config
-
-- Syntax highlighting
-
-- Scrollable notebook side pane
-
-- Resolve "Save note when switching tab"
-
-- Fix note sync status #87
-
-- Resolve "Delete unused code"
-
-- Resolve "Reformat files"
-
-- Resolve "Prompt save on tab close"
-
-- Fixed most warnings
-
-- App now stores files in USER_HOME/.paninotes
-
-- Deleting notes and notebooks
-
-
+This sprint included the following functionality:
+- Code block & Syntax highlighting using the hilite.me API
+- Make the note and notebook pane scrollable for a long list of notes and notebooks
+- Persist the window size and position, and theme for when the user next opens the app
+- Exporting the note as a PDF
+- Add icons to each opened note to signal backed up notes and notebooks
+- Enhanced usage statistics for word count, paragraph count, and timestamp for when last backed up
+- Fix the save on close confirmation to also prompt when closing a tab
+- Add ability to delete notes and notebooks
+- Store the user's note and notebooks in a local .paninotes folder in their home directory
+- Various bug fixes, polishing, and code refactoring
 
 <details>
 <summary>40 Issues closed</summary>

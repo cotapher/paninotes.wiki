@@ -1,19 +1,24 @@
-Testing
+## Testing Strategy
 
-## What was your testing strategy?
+Our testing strategy was to test core functionality to ensure that we don't make breaking changes when we are collaborating. We tried to use Test Driven Development as much as possible. We also reran the tests whenever we refactored our code.
 
-Our testing strategy was to test core functionality to ensure tha we don't make breaking changes when we are collaborating. We tried to use Test Driven Development as much as possible. We also reran the tests whenever we refactored our code.
+## Types of Tests
 
-## Identify the different tests that you were able to perform.
 This included unit tests for both the server and client, and integration tests for the UI.
 
-## What testing framework did you use? Did it support your strategy adequately?
+## Testing Framework and Strategy
 
-The unit testing framework was nice to support the strategy shown in class. All of our unit test follow this method.
+For functionality tests, we utilized JUnit to test the behaviour of core functions. Then, for UI tests, we used the TestFx framework. The TestFx framework allowed us to test JavaFX UI elements with an automated bot called a FxRobot, which automated button clicks and entering text. We used this bot to test elements such as making sure our popups actually create notes and notebooks properly, and that our side panes properly displayed all the required notes and notebooks.
 
-Arrange: bring the system under test (SUT) to the starting state.
-Act: call the method or methods that you want to test.
-Assert: verify the outcome of the above action. This can be based on return values, or some other conditions that you can check.
+Our unit tests followed the steps shown in class:
+- Arrange: bring the system under test (SUT) to the starting state. We used the `@Start` annotation (which is similar to the `@Before` annotation in JUnit) to initialize our starting state before each test is run.
+- Act: call the method or methods that you want to test. In each test, we would call the corresponding method(s) with predefined parameters.
+- Assert: verify the outcome of the above action. We had hardcoded desired return values for the functions we called with predefined parameters, so we ensured that these functions returned the right values. For the UI tests, we ensure that the correct UI elements are displayed.
 
-The TestFx Framework was really nice as it allows us to test JavaFX UI elements with a automated bot called FxRobot. This ensured that our application worked from a user's perspective.
+## Test Results PaninotesClient:
+![image](uploads/fe7a61cd4f7eddd57fda9b2e8c189f03/image.png)
+## Test Results PaninotesServer:
+![image](uploads/726423b58f1d196e5db5640c8dfce2a9/image.png)
 
+## UI Test Example for the Side Notebook Pane:
+![Side_Notebook_pane_test_recording](uploads/c4616c6ca4a5a84e9076f722c92220e4/Side_Notebook_pane_test_recording.mp4)

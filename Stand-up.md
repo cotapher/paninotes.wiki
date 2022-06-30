@@ -1,3 +1,3 @@
-We track our standup notes in this shared excel sheet:
+We transitioned from our meeting minutes to stand ups. We tracked our standup notes in this shared excel sheet, where each row corresponds to a day, and there is a separate sheet for each team member. In the beginning of each meeting, we would independently fill out the standup sheet, and then go around in a group explaining our work for the rest of the day, and anything that we are blocked on.
 
 https://uofwaterloo.sharepoint.com/:x:/r/sites/tm-class-cs398winter2022-761172-Team203/Shared%20Documents/Team%20203/Standup%20Tracking.xlsx?d=wabaa3e75f9e043f087ed4cbd34951a5d&csf=1&web=1&e=1MQojB

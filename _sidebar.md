@@ -9,12 +9,13 @@
     - [Sprint 1 Release](Sprint-1-Release)
     - [Sprint 2 Release](Sprint-2-Release)
     - [Sprint 3 Release](Sprint-3-Release)
-    - [Acknowlegement](Acknowlegement)
-    - [CS398 Project](cs-398-project)
+    - [Screenshots](Screenshots)
+    - [Acknowledgement](Acknowledgements/Acknowledgements-and-Licenses)
+
+
 - Resources
-    - [Design Review #1 Slides](design-review-#1-slides)
-    - [Meeting Minutes: February](meeting-minutes:-february)
-    - [Meeting Minutes: January](meeting-minutes:-january)
+    - [Design Review #1 Slides](design-review-1)
+    - [Meeting Minutes: February](meeting-minutes-for-february)
+    - [Meeting Minutes: January](meeting-minutes-for-january)
     - [Personas and Interview Prep](personas-and-interview-prep)
-    - [Project Plan](project-plan)
     - [Stand up](stand-up)
