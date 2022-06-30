@@ -2,7 +2,7 @@
 
 ## Winter 2022 Final Report
 
-**Paninotes**: A desktop note-taking application for Windows, Mac, and Linux. Our name is inspired by the iconic Waterloo restaurant Mr. Paninos Beijing House.
+**Paninotes**: A desktop note-taking application for Windows, Mac, and Linux. Our name is inspired by the iconic Waterloo restaurant Mr. Paninos House.
 
 Team:
 - Cotapher Xie
@@ -10,7 +10,7 @@ Team:
 - Kelly Jia
 - Kevin Li
 
-<img src="uploads/1f69d68ee88eac8e01b4e68e9d643571/paninote.png" width="450"/>
+[<img src="uploads/1f69d68ee88eac8e01b4e68e9d643571/paninote.png" width="450"/>](https://user-images.githubusercontent.com/34748712/168768768-db25cdfc-fe01-431f-8bfa-f12d2b66bfda.png)
 
 ## Installation
 
